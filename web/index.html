@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-in-One Video Studio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='36' font-weight='800' fill='white'%3EV%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --panel: #131827;
+      --panel-2: #1a2136;
+      --border: #27314e;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-2: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 15% 10%, rgba(99,102,241,0.16), transparent 40%),
+                  radial-gradient(circle at 85% 90%, rgba(56,189,248,0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .shell { max-width: 1280px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #fff;
+      box-shadow: 0 8px 24px rgba(99,102,241,0.35);
+    }
+    h1 { font-size: 22px; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 13px; margin-top: 2px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 14px; font-size: 12px; color: var(--muted);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .pill strong { color: var(--text); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px;
+      background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px;
+    }
+    .tab {
+      border: none; background: transparent; color: var(--muted); font-weight: 600; font-size: 13px;
+      padding: 10px 16px; border-radius: 10px; cursor: pointer; transition: 0.15s ease;
+    }
+    .tab:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .tab.active {
+      color: #fff; background: linear-gradient(135deg, var(--accent), #4f46e5);
+      box-shadow: 0 4px 14px rgba(99,102,241,0.35);
+    }
+    .view { display: none; }
+    .view.active { display: block; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; }
+    @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+    .repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+    .repo-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 16px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.15s;
+    }
+    .repo-card:hover { border-color: var(--accent); }
+    .repo-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .repo-name { font-weight: 700; font-size: 15px; word-break: break-word; }
+    .badge {
+      font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      padding: 3px 8px; border-radius: 999px; white-space: nowrap;
+      border: 1px solid var(--border); color: var(--muted); background: var(--panel-2);
+    }
+    .badge.ready { color: var(--green); border-color: rgba(52,211,153,0.4); background: rgba(52,211,153,0.1); }
+    .badge.cat { color: var(--accent-2); border-color: rgba(56,189,248,0.35); background: rgba(56,189,248,0.08); }
+    .repo-desc { font-size: 13px; color: var(--muted); line-height: 1.45; min-height: 36px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11px; padding: 2px 8px; border-radius: 6px;
+      background: var(--panel-2); color: #cbd5e1; border: 1px solid var(--border);
+    }
+    .actions { display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      padding: 8px 13px; border-radius: 9px; font-size: 12px; font-weight: 600; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: 0.15s;
+    }
+    .btn:hover { border-color: var(--accent); background: #232c48; }
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), #4f46e5); border-color: transparent; color: #fff;
+      padding: 11px 18px; font-size: 13px;
+    }
+    .btn.primary:hover { filter: brightness(1.08); }
+    .btn.danger { color: var(--red); border-color: rgba(248,113,113,0.35); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
+    input, textarea, select {
+      width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px 12px; font-size: 13px; font-family: inherit; outline: none;
+    }
+    input:focus, textarea:focus, select:focus { border-color: var(--accent); }
+    input[type="file"] { padding: 7px 10px; color: var(--muted); cursor: pointer; }
+    input[type="file"]::file-selector-button {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 7px; padding: 6px 12px; margin-right: 10px; font-weight: 600; font-size: 12px;
+      cursor: pointer; transition: 0.15s;
+    }
+    input[type="file"]::file-selector-button:hover { border-color: var(--accent); background: #232c48; }
+    .toolbar input { max-width: 300px; }
+    .field { margin-bottom: 14px; }
+    label { display: block; font-size: 12px; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .status-box {
+      margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 13px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--muted);
+      display: none; white-space: pre-wrap;
+    }
+    .status-box.show { display: block; }
+    .status-box.ok { border-color: rgba(52,211,153,0.45); color: var(--green); }
+    .status-box.err { border-color: rgba(248,113,113,0.45); color: var(--red); }
+    video.preview {
+      width: 100%; max-height: 540px; border-radius: 12px; background: #000;
+      border: 1px solid var(--border);
+    }
+    .placeholder {
+      height: 360px; border: 1px dashed var(--border); border-radius: 12px;
+      display: grid; place-items: center; color: var(--muted); font-size: 13px; text-align: center; padding: 20px;
+    }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.72); display: none;
+      place-items: center; z-index: 50; padding: 20px;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal {
+      width: min(760px, 100%); max-height: 85vh; overflow: auto;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+    }
+    .modal pre {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px; overflow: auto; font-size: 12px; line-height: 1.5; color: #cbd5e1; white-space: pre-wrap;
+      margin-top: 12px;
+    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--panel); color: var(--muted);
+    }
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <h1>All-in-One Video Studio</h1>
+          <div class="subtitle">All forked GitHub engines unified • Zero-token Reels, Shorts, clipping &amp; skills</div>
+        </div>
+      </div>
+      <div class="stats" id="headerStats">
+        <span class="pill"><span class="dot"></span> Loading status…</span>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="short">Generate Short / Reel (0 Tokens)</button>
+      <button class="tab" data-tab="clip">Clip Video to 9:16</button>
+      <button class="tab" data-tab="repos">All Forked Engines</button>
+      <button class="tab" data-tab="skills">Agent Skills Hub</button>
+      <button class="tab" data-tab="gallery">Outputs Gallery</button>
+    </div>
+
+    <!-- Generate Short -->
+    <section class="view active" id="view-short">
+      <div class="grid-2">
+        <div class="card">
+          <h2 style="font-size:17px;margin-bottom:6px;">Zero-Token Vertical Short / Reel Generator</h2>
+          <p class="subtitle" style="margin-bottom:16px;">Free neural voiceover (<code>edge-tts</code>) + animated themed canvas (or your video/image) + burned ASS captions via <code>ffmpeg</code>. Zero API keys.</p>
+          <form id="shortForm">
+            <div class="field">
+              <label>Spoken Script *</label>
+              <textarea id="shortText" name="text" rows="5" required placeholder="Paste your hook and script here…">Stop burning API tokens just to make vertical Reels. This All-in-One Video Studio turns any script into a crisp 1080 by 1920 video with free neural voiceover and synced captions right on your machine.</textarea>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label>Headline Overlay (optional)</label>
+                <input name="title" placeholder="e.g. Zero-Token Shorts" />
+              </div>
+              <div class="field">
+                <label>Top Badge</label>
+                <input name="badge" value="AI SHORT • ZERO TOKENS" />
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label>Voice</label>
+                <select name="voice" id="voiceSelect"></select>
+              </div>
+              <div class="field">
+                <label>Theme</label>
+                <select name="theme" id="themeSelect">
+                  <option value="midnight">Midnight (Indigo / Cyan)</option>
+                  <option value="sunset">Sunset (Coral / Pink)</option>
+                  <option value="emerald">Emerald (Mint / Teal)</option>
+                  <option value="cyber">Cyber (Magenta / Neon)</option>
+                  <option value="minimal">Minimal (Dark / Gold)</option>
+                </select>
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label>Speech Speed</label>
+                <input name="rate" value="+5%" placeholder="+5%" />
+              </div>
+              <div class="field">
+                <label>Custom Background Image/Video (optional)</label>
+                <input type="file" name="bg_file" accept="image/*,video/*" />
+              </div>
+            </div>
+            <button type="submit" class="btn primary" id="shortBtn">Generate 9:16 Short MP4</button>
+            <div class="status-box" id="shortStatus"></div>
+          </form>
+        </div>
+        <div class="card">
+          <h2 style="font-size:16px;margin-bottom:12px;">Live Preview</h2>
+          <div id="shortPreview" class="placeholder">Your generated 1080×1920 MP4 will appear here with instant playback &amp; download.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clip Video -->
+    <section class="view" id="view-clip">
+      <div class="grid-2">
+        <div class="card">
+          <h2 style="font-size:17px;margin-bottom:6px;">Local-First 9:16 Vertical Clipper</h2>
+          <p class="subtitle" style="margin-bottom:16px;">Upload any landscape/square video or paste a URL (<code>yt-dlp</code>) to trim and reframe into a Reel/Short with optional headline &amp; local Whisper captions.</p>
+          <form id="clipForm">
+            <div class="field">
+              <label>Upload Video File</label>
+              <input type="file" name="video_file" accept="video/*" />
+            </div>
+            <div class="field">
+              <label>Or Video URL / Local Path</label>
+              <input name="source_url" placeholder="https://... or /path/to/video.mp4" />
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label>Start Time (seconds)</label>
+                <input type="number" step="0.5" min="0" name="start" value="0" />
+              </div>
+              <div class="field">
+                <label>Duration (seconds)</label>
+                <input type="number" step="0.5" min="1" max="180" name="duration" value="25" />
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label>Vertical Framing Mode</label>
+                <select name="mode">
+                  <option value="blur">Blur-Fill (keeps full frame)</option>
+                  <option value="crop">Center Crop (1080×1920 fill)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Top Headline Banner (optional)</label>
+                <input name="headline" placeholder="e.g. Best Moment!" />
+              </div>
+            </div>
+            <div class="field">
+              <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+                <input type="checkbox" name="auto_captions" value="true" style="width:auto;" />
+                Enable local Whisper auto-captions (when <code>faster-whisper</code> is installed)
+              </label>
+            </div>
+            <button type="submit" class="btn primary" id="clipBtn">Clip to 9:16 Reel MP4</button>
+            <div class="status-box" id="clipStatus"></div>
+          </form>
+        </div>
+        <div class="card">
+          <h2 style="font-size:16px;margin-bottom:12px;">Clip Preview</h2>
+          <div id="clipPreview" class="placeholder">Your clipped 1080×1920 Reel will appear here.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Forked Engines -->
+    <section class="view" id="view-repos">
+      <div class="toolbar">
+        <input id="repoSearch" placeholder="Search 25 forked engines…" />
+        <div class="chip-row" id="catFilters"></div>
+        <button class="btn" id="reindexBtn" style="margin-left:auto;">↻ Re-index Repos</button>
+      </div>
+      <div class="repo-grid" id="repoGrid"></div>
+    </section>
+
+    <!-- Skills Hub -->
+    <section class="view" id="view-skills">
+      <div class="toolbar">
+        <input id="skillSearch" placeholder="Search indexed SKILL.md skills…" />
+        <span class="pill" id="skillCountPill">0 skills</span>
+      </div>
+      <div class="repo-grid" id="skillGrid"></div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="view" id="view-gallery">
+      <div class="toolbar">
+        <h2 style="font-size:17px;">Generated Outputs</h2>
+        <button class="btn" id="refreshGalleryBtn" style="margin-left:auto;">↻ Refresh</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <h3 id="modalTitle" style="font-size:18px;"></h3>
+        <button class="btn" id="modalClose">Close</button>
+      </div>
+      <div id="modalMeta" class="subtitle" style="margin-top:6px;"></div>
+      <pre id="modalBody"></pre>
+    </div>
+  </div>
+
+  <script>
+    let REGISTRY = { repos: [], skills: [], categories: {} };
+    let activeCategory = "all";
+
+    // Tabs
+    document.querySelectorAll(".tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".view").forEach((v) => v.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("view-" + btn.dataset.tab).classList.add("active");
+        if (btn.dataset.tab === "gallery") loadGallery();
+      });
+    });
+
+    function openModal(title, meta, body) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalMeta").textContent = meta || "";
+      document.getElementById("modalBody").textContent = body || "No content.";
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+    document.getElementById("modalClose").onclick = () => document.getElementById("modalBackdrop").classList.remove("open");
+    document.getElementById("modalBackdrop").onclick = (e) => {
+      if (e.target.id === "modalBackdrop") e.target.classList.remove("open");
+    };
+
+    async function loadStatus() {
+      const res = await fetch("/api/status");
+      const data = await res.json();
+      const toolsOk = Object.values(data.tools).filter(Boolean).length;
+      document.getElementById("headerStats").innerHTML = `
+        <span class="pill"><span class="dot"></span> <strong>${data.total_repos}</strong>&nbsp;Forks</span>
+        <span class="pill"><strong>${data.total_skills}</strong>&nbsp;Skills</span>
+        <span class="pill"><strong>${data.total_outputs}</strong>&nbsp;Videos</span>
+        <span class="pill">ffmpeg: <strong>${data.tools.ffmpeg ? "OK" : "MISSING"}</strong></span>
+        <span class="pill">Tools: <strong>${toolsOk}/${Object.keys(data.tools).length}</strong></span>
+      `;
+      const vs = document.getElementById("voiceSelect");
+      if (!vs.children.length) {
+        data.voices.forEach((v) => {
+          const opt = document.createElement("option");
+          opt.value = v.id; opt.textContent = v.label;
+          vs.appendChild(opt);
+        });
+      }
+    }
+
+    async function loadRegistry() {
+      const res = await fetch("/api/registry");
+      REGISTRY = await res.json();
+      renderCatFilters();
+      renderRepos();
+      renderSkills();
+    }
+
+    function renderCatFilters() {
+      const cats = [["all", "All (" + REGISTRY.repos.length + ")"]];
+      Object.entries(REGISTRY.categories || {}).forEach(([k, v]) => {
+        const count = REGISTRY.repos.filter((r) => r.category === k).length;
+        if (count > 0) cats.push([k, v.label.split(" ")[0] + " (" + count + ")"]);
+      });
+      const el = document.getElementById("catFilters");
+      el.innerHTML = "";
+      cats.forEach(([key, label]) => {
+        const b = document.createElement("button");
+        b.className = "chip" + (activeCategory === key ? " active" : "");
+        b.textContent = label;
+        b.onclick = () => { activeCategory = key; renderCatFilters(); renderRepos(); };
+        el.appendChild(b);
+      });
+    }
+
+    function renderRepos() {
+      const q = document.getElementById("repoSearch").value.toLowerCase();
+      const filtered = REGISTRY.repos.filter((r) => {
+        if (activeCategory !== "all" && r.category !== activeCategory) return false;
+        if (!q) return true;
+        return r.name.toLowerCase().includes(q) || (r.description || "").toLowerCase().includes(q) || r.stack.join(" ").toLowerCase().includes(q);
+      });
+      const grid = document.getElementById("repoGrid");
+      grid.innerHTML = filtered.map((r) => `
+        <div class="repo-card">
+          <div class="repo-head">
+            <div class="repo-name">${r.name}</div>
+            <span class="badge ${r.env_ready ? "ready" : ""}">${r.env_ready ? "Ready" : "Cloned"}</span>
+          </div>
+          <div><span class="badge cat">${r.category}</span> <span style="font-size:11px;color:var(--muted);margin-left:6px;">${r.size_mb} MB${r.skills_count ? " • " + r.skills_count + (r.skills_count === 1 ? " skill" : " skills") : ""}</span></div>
+          <div class="repo-desc">${r.description || "Forked repository ready in unified studio."}</div>
+          <div class="tags">${r.stack.map((s) => `<span class="tag">${s}</span>`).join("")}</div>
+          <div class="actions">
+            <button class="btn" onclick='showRepoInfo(${JSON.stringify(r.name)})'>Details</button>
+            <button class="btn" onclick='setupRepo(${JSON.stringify(r.name)}, this)'>Setup Env</button>
+            <a class="btn" href="${r.url}" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.showRepoInfo = (name) => {
+      const r = REGISTRY.repos.find((x) => x.name === name);
+      if (!r) return;
+      openModal(
+        r.name,
+        `${r.fork} • ${r.category_label} • ${r.token_profile}`,
+        `Path: ${r.path}\nQuickstart: ${r.quickstart}\nCLI setup: ./studio setup ${r.name}\n\n--- README Excerpt ---\n${r.readme_excerpt || "(no excerpt)"}`
+      );
+    };
+
+    window.setupRepo = async (name, btn) => {
+      btn.disabled = true; btn.textContent = "Installing…";
+      try {
+        const res = await fetch(`/api/repos/${encodeURIComponent(name)}/setup`, { method: "POST" });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Setup failed");
+        openModal(`Setup: ${name}`, "Completed", data.log || "OK");
+        await loadRegistry();
+      } catch (err) {
+        openModal(`Setup Error: ${name}`, "Failed", err.message);
+      } finally {
+        btn.disabled = false; btn.textContent = "Setup Env";
+      }
+    };
+
+    function renderSkills() {
+      const q = document.getElementById("skillSearch").value.toLowerCase();
+      const filtered = REGISTRY.skills.filter((s) =>
+        !q || s.name.toLowerCase().includes(q) || s.description.toLowerCase().includes(q) || s.repo.toLowerCase().includes(q)
+      );
+      document.getElementById("skillCountPill").textContent = `${filtered.length} ${filtered.length === 1 ? "skill" : "skills"}`;
+      document.getElementById("skillGrid").innerHTML = filtered.slice(0, 120).map((s) => `
+        <div class="repo-card">
+          <div class="repo-name">${s.name}</div>
+          <div><span class="badge cat">${s.repo}</span></div>
+          <div class="repo-desc">${s.description || "Agent skill indexed from forked repository."}</div>
+          <div class="actions">
+            <button class="btn" onclick='viewSkill(${JSON.stringify(s.slug)})'>View SKILL.md</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.viewSkill = async (slug) => {
+      const res = await fetch(`/api/skills/${encodeURIComponent(slug)}`);
+      const data = await res.json();
+      openModal(data.name, `From ${data.repo} • ${data.path}`, data.content);
+    };
+
+    document.getElementById("repoSearch").addEventListener("input", renderRepos);
+    document.getElementById("skillSearch").addEventListener("input", renderSkills);
+    document.getElementById("reindexBtn").onclick = async () => {
+      const btn = document.getElementById("reindexBtn");
+      btn.textContent = "Re-indexing…";
+      await fetch("/api/reindex", { method: "POST" });
+      await loadRegistry();
+      await loadStatus();
+      btn.textContent = "↻ Re-index Repos";
+    };
+
+    function showPreview(containerId, result) {
+      document.getElementById(containerId).innerHTML = `
+        <video class="preview" controls src="${result.url}"></video>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap;">
+          <span class="subtitle">${result.filename} • ${result.resolution} • ${result.duration}s • ${result.size_mb} MB • <strong>0 tokens</strong></span>
+          <a class="btn primary" style="padding:8px 14px;font-size:12px;" href="${result.url}" download>Download MP4</a>
+        </div>
+      `;
+    }
+
+    document.getElementById("shortForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("shortBtn");
+      const status = document.getElementById("shortStatus");
+      btn.disabled = true; btn.textContent = "Generating MP4…";
+      status.className = "status-box show";
+      status.textContent = "Synthesizing free voiceover, rendering frames & burning captions…";
+      try {
+        const res = await fetch("/api/generate/short", { method: "POST", body: new FormData(e.target) });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Generation failed");
+        status.className = "status-box show ok";
+        status.textContent = `Done in ${data.duration}s video (${data.size_mb} MB, ${data.cues} caption cues, 0 tokens).`;
+        showPreview("shortPreview", data);
+        loadStatus();
+      } catch (err) {
+        status.className = "status-box show err";
+        status.textContent = err.message;
+      } finally {
+        btn.disabled = false; btn.textContent = "Generate 9:16 Short MP4";
+      }
+    };
+
+    document.getElementById("clipForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("clipBtn");
+      const status = document.getElementById("clipStatus");
+      btn.disabled = true; btn.textContent = "Clipping MP4…";
+      status.className = "status-box show";
+      status.textContent = "Processing vertical 9:16 clip with ffmpeg…";
+      try {
+        const res = await fetch("/api/generate/clip", { method: "POST", body: new FormData(e.target) });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Clip failed");
+        status.className = "status-box show ok";
+        status.textContent = `Clipped ${data.duration}s (${data.size_mb} MB, ${data.mode} mode, 0 tokens).`;
+        showPreview("clipPreview", data);
+        loadStatus();
+      } catch (err) {
+        status.className = "status-box show err";
+        status.textContent = err.message;
+      } finally {
+        btn.disabled = false; btn.textContent = "Clip to 9:16 Reel MP4";
+      }
+    };
+
+    async function loadGallery() {
+      const res = await fetch("/api/outputs");
+      const data = await res.json();
+      const grid = document.getElementById("galleryGrid");
+      if (!data.outputs.length) {
+        grid.innerHTML = `<div class="placeholder" style="grid-column:1/-1;height:180px;">No videos generated yet. Try generating a Short or clipping a video!</div>`;
+        return;
+      }
+      grid.innerHTML = data.outputs.map((o) => `
+        <div class="repo-card">
+          <video class="preview" style="max-height:300px;" controls src="${o.url}"></video>
+          <div style="font-size:12px;font-weight:600;word-break:break-all;">${o.filename}</div>
+          <div class="subtitle">${o.size_mb} MB</div>
+          <div class="actions">
+            <a class="btn" href="${o.url}" download>Download</a>
+            <button class="btn danger" onclick='delOutput(${JSON.stringify(o.filename)})'>Delete</button>
+          </div>
+        </div>
+      `).join("");
+    }
+    window.delOutput = async (filename) => {
+      await fetch(`/api/outputs/${encodeURIComponent(filename)}`, { method: "DELETE" });
+      loadGallery(); loadStatus();
+    };
+    document.getElementById("refreshGalleryBtn").onclick = loadGallery;
+
+    loadStatus();
+    loadRegistry();
+  </script>
+</body>
+</html>

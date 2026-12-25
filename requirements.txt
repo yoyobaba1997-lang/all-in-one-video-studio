@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+edge-tts>=6.1
+pillow>=10.0
+pyyaml>=6.0
+yt-dlp>=2024.0

@@ -1,0 +1,156 @@
+{
+  "owner": "yoyobaba1997-lang",
+  "total_repos": 25,
+  "repos": [
+    {
+      "name": "AI-Youtube-Shorts-Generator",
+      "category": "clippers",
+      "url": "https://github.com/yoyobaba1997-lang/AI-Youtube-Shorts-Generator",
+      "description": "Whisper + LLM highlight detection to vertical 9:16 shorts"
+    },
+    {
+      "name": "autoclip",
+      "category": "clippers",
+      "url": "https://github.com/yoyobaba1997-lang/autoclip",
+      "description": "Local-first OpusClip alternative & MCP server"
+    },
+    {
+      "name": "MoneyPrinter",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/MoneyPrinter",
+      "description": "Automated YouTube Shorts creator using MoviePy"
+    },
+    {
+      "name": "MoneyPrinterTurbo",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/MoneyPrinterTurbo",
+      "description": "One-click HD short video generator from topic/keyword"
+    },
+    {
+      "name": "MoneyPrinterV2",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/MoneyPrinterV2",
+      "description": "Automated YouTube Shorts & online content workflows"
+    },
+    {
+      "name": "ShortGPT",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/ShortGPT",
+      "description": "Framework for YouTube Shorts / TikTok channel automation"
+    },
+    {
+      "name": "VUZA-Free-AI-Video-Creator-and-Pinterest-Video-Scraper",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/VUZA-Free-AI-Video-Creator-and-Pinterest-Video-Scraper",
+      "description": "Free voiceover/subtitles + Pinterest/Pexels/Pixabay scraper"
+    },
+    {
+      "name": "purffle-shorts",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/purffle-shorts",
+      "description": "Python faceless Shorts maker (Ollama/any LLM + free TTS)"
+    },
+    {
+      "name": "yt-automation",
+      "category": "faceless",
+      "url": "https://github.com/yoyobaba1997-lang/yt-automation",
+      "description": "100% free Shorts pipeline (Groq + Kokoro TTS + FFmpeg)"
+    },
+    {
+      "name": "fframes",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/fframes",
+      "description": "Fast programmatic video rendering framework"
+    },
+    {
+      "name": "html-video",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/html-video",
+      "description": "HTML, CSS & data to MP4 for coding agents (21 templates)"
+    },
+    {
+      "name": "hyperframes",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/hyperframes",
+      "description": "Open-source AI video editor: write HTML, render MP4 (HeyGen)"
+    },
+    {
+      "name": "kinetograph",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/kinetograph",
+      "description": "Blazingly fast programmatic video engine for agents"
+    },
+    {
+      "name": "motionscript",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/motionscript",
+      "description": "Zero-dependency CLI rendering JS/TS/JSX/TSX to video"
+    },
+    {
+      "name": "openmotion",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/openmotion",
+      "description": "Open-source CapCut & motion graphics editor with MP4 export"
+    },
+    {
+      "name": "remotion",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/remotion",
+      "description": "React programmatic video rendering framework"
+    },
+    {
+      "name": "zerochrome",
+      "category": "programmatic",
+      "url": "https://github.com/yoyobaba1997-lang/zerochrome",
+      "description": "Zero-browser ultra-light programmatic video engine"
+    },
+    {
+      "name": "OpenMontage",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/OpenMontage",
+      "description": "Open-source AI agent video production system"
+    },
+    {
+      "name": "awesome-claude-video-skills",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/awesome-claude-video-skills",
+      "description": "Curated index of 180 coding-agent video repos"
+    },
+    {
+      "name": "brag",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/brag",
+      "description": "One-command short launch video generator from any repo"
+    },
+    {
+      "name": "claude-animation-skills",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/claude-animation-skills",
+      "description": "16 skills for generating Reel animations without footage"
+    },
+    {
+      "name": "herk-edit-kit",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/herk-edit-kit",
+      "description": "15 skills for transcript-driven Reels & Shorts editing"
+    },
+    {
+      "name": "stickman-video-director",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/stickman-video-director",
+      "description": "Turn any script into animated stickman Shorts/TikToks"
+    },
+    {
+      "name": "video-shotcraft",
+      "category": "skills",
+      "url": "https://github.com/yoyobaba1997-lang/video-shotcraft",
+      "description": "Remotion video skill: 124 shot recipes & 150 motion previews"
+    },
+    {
+      "name": "gemini-skills",
+      "category": "support",
+      "url": "https://github.com/yoyobaba1997-lang/gemini-skills",
+      "description": "Skills for Gemini API, SDK & agent interactions (pre-existing)"
+    }
+  ]
+}
