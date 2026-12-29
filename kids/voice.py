@@ -76,7 +76,9 @@ def pluck(m, d=0.7, v=0.3, seed=0):  # soft ukulele-like tone
 def noise(d, seed=1): return np.random.default_rng(seed).uniform(-1, 1, int(SR * d))
 
 
-def smooth(x, n): return np.convolve(x, np.ones(n) / n, "same")
+def smooth(x, n):  # moving average via running sum: constant cost whatever the window
+    c = np.cumsum(np.concatenate([np.zeros(n // 2 + 1), x, np.zeros(n - n // 2)]))
+    return ((c[n:] - c[:-n]) / n)[:len(x)]
 
 
 def sweep(f0, f1, d, v=.3):
