@@ -157,6 +157,15 @@ def cmd_clip(args: argparse.Namespace) -> None:
     print(json.dumps(result, indent=2))
 
 
+def cmd_kids(args: argparse.Namespace) -> None:
+    import subprocess
+
+    cmd = [sys.executable, str(BASE_DIR / "kids" / "make.py"), *args.ids, "--jobs", str(args.jobs)]
+    cmd += ["--silent"] if args.silent else []
+    cmd += ["--sheet"] if args.sheet else []
+    sys.exit(subprocess.run(cmd).returncode)
+
+
 def cmd_serve(args: argparse.Namespace) -> None:
     import uvicorn
 
@@ -212,6 +221,13 @@ def build_parser() -> argparse.ArgumentParser:
     pc.add_argument("--captions", action="store_true", help="Auto-caption locally if faster-whisper is installed")
     pc.add_argument("--out", default=None)
     pc.set_defaults(func=cmd_clip)
+
+    pk = sub.add_parser("kids", help="Build the kids whiteboard shorts (kids/episodes)")
+    pk.add_argument("ids", nargs="*", default=["all"], help="Episode numbers, or 'all'")
+    pk.add_argument("--silent", action="store_true", help="Preview without voice")
+    pk.add_argument("--sheet", action="store_true", help="Contact-sheet PNG instead of a video")
+    pk.add_argument("--jobs", type=int, default=3)
+    pk.set_defaults(func=cmd_kids)
 
     pserv = sub.add_parser("serve", help="Start the unified web dashboard")
     pserv.add_argument("--host", default="0.0.0.0")

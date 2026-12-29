@@ -1,0 +1,70 @@
+const R = '#e63946';
+const petal = (a) => { const x = 300 + Math.cos(a) * 78, y = 165 + Math.sin(a) * 78; return `M${x - 46} ${y}a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z`; };
+export default {
+  title: 'Number se Drawing!',
+  youtubeTitle: 'Number se Drawing banao! 1 2 3 4 5 | Easy Drawing for Kids #shorts',
+  theme: { frame: '#ffb703', accent: R },
+  sketches: {
+    one: [{ d: 'M300 235L300 560', c: R, w: 22 }],
+    flower: [
+      ...[0, 1, 2, 3, 4].map((i) => ({ d: petal(-Math.PI / 2 + (i * Math.PI * 2) / 5), fill: '#ff70a6' })),
+      { d: 'M258 165a42 42 0 1 0 84 0a42 42 0 1 0 -84 0Z', fill: '#ffd60a' },
+      { d: 'M302 450C350 370 430 370 460 400C430 460 360 480 302 450Z', fill: '#52b788' },
+      { d: 'M298 500C250 420 170 420 140 450C170 510 240 530 298 500Z', fill: '#52b788' },
+    ],
+    two: [{ d: 'M205 185C205 85 360 80 365 185C370 280 205 350 190 470L430 470', c: R, w: 22 }],
+    duck: [
+      { d: 'M205 185C205 85 360 80 365 185C370 250 300 300 260 345C330 380 430 370 520 290C540 400 510 470 430 470L190 470C195 420 215 385 245 345C225 300 205 250 205 185Z', fill: '#fff3b0', w: 8 },
+      { d: 'M207 170L120 200L212 222Z', fill: '#fb8500' },
+      { d: 'M330 400C370 440 440 430 470 380', w: 9 },
+      { d: 'M262 165a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z', fill: '#2b2d42', line: false },
+      { d: 'M80 505C110 485 140 525 170 505C200 485 230 525 260 505C290 485 320 525 350 505C380 485 410 525 440 505C470 485 500 525 530 505', c: '#219ebc', w: 12 },
+    ],
+    three: [{ d: 'M320 150C400 60 520 130 480 220C460 275 400 290 340 295C430 300 520 350 480 440C440 520 340 490 320 430', c: R, w: 22 }],
+    butterfly: [
+      { d: 'M320 150C400 60 520 130 480 220C460 275 400 290 320 295Z', fill: '#90e0ef', w: 8 },
+      { d: 'M320 295C430 300 520 350 480 440C440 520 340 490 320 430Z', fill: '#ffafcc', w: 8 },
+      { d: 'M280 150C200 60 80 130 120 220C140 275 200 290 280 295Z', fill: '#90e0ef' },
+      { d: 'M280 295C170 300 80 350 120 440C160 520 260 490 280 430Z', fill: '#ffafcc' },
+      { d: 'M300 130C335 130 335 460 300 470C265 460 265 130 300 130Z', fill: '#ffd166' },
+      { d: 'M292 132C280 90 250 70 225 75', w: 9 }, { d: 'M308 132C320 90 350 70 375 75', w: 9 },
+      { d: 'M385 195a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z', fill: '#ffffff' }, { d: 'M165 195a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z', fill: '#ffffff' },
+      { d: 'M285 175a6 6 0 1 0 12 0a6 6 0 1 0 -12 0ZM304 175a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z', fill: '#2b2d42', line: false },
+    ],
+    four: [{ d: 'M320 90L150 350L430 350', c: R, w: 22 }, { d: 'M320 90L320 440', c: R, w: 22 }],
+    boat: [
+      { d: 'M320 90L150 350L320 350Z', fill: '#ffd166', w: 8 },
+      { d: 'M320 130L320 350L450 350Z', fill: '#ff9f1c' },
+      { d: 'M110 430L510 430L440 530L180 530Z', fill: '#bc6c25' },
+      { d: 'M320 90L385 65L320 45Z', fill: '#ef476f' },
+      { d: 'M60 550C100 525 140 575 180 550C220 525 260 575 300 550C340 525 380 575 420 550C460 525 500 575 540 550', c: '#219ebc', w: 14 },
+    ],
+    five: [{ d: 'M400 120L215 120L205 265C300 215 420 270 415 380C410 500 260 530 175 455', c: R, w: 22 }],
+    boy: [
+      { d: 'M300 235C400 235 425 320 415 380C405 480 340 510 290 510C220 510 160 465 160 380C160 300 210 235 300 235Z', fill: '#ffd6a5', w: 8 },
+      { d: 'M215 120L400 120L405 262C340 225 260 230 190 285Z', fill: '#4361ee', w: 8 },
+      { d: 'M400 262C470 262 510 280 520 305C470 310 430 305 400 290Z', fill: '#3a0ca3' },
+      { d: 'M228 355a17 17 0 1 0 34 0a17 17 0 1 0 -34 0ZM318 355a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z', fill: '#2b2d42', line: false },
+      { d: 'M235 420C260 465 325 465 350 420', w: 11 },
+      { d: 'M195 400a17 12 0 1 0 34 0a17 12 0 1 0 -34 0ZM355 400a17 12 0 1 0 34 0a17 12 0 1 0 -34 0Z', fill: '#ff8fa3', line: false },
+    ],
+  },
+  beats: [
+    { say: 'नमस्ते बच्चों! मैं हूँ पिंकू पेंसिल!', cap: 'Namaste bachchon! Main hoon *Pinku* *Pencil!*', mood: 'wow',
+      els: [{ t: 'text', v: '1 2 3 4 5', y: 700, size: 190, color: '#118ab2' }] },
+    { say: 'आज हम नंबर से ड्रॉइंग बनाएँगे। कॉपी पेंसिल ले आओ!', cap: 'Aaj hum *number* se *drawing* banayenge. Copy pencil le aao!' },
+    ...[
+      ['one', 'flower', '1', 'Phool', 'एक! सीधी लाइन। अब इससे क्या बनेगा?', '*Ek!* Seedhi line. Ab isse kya banega?', 'गोल गोल पंखुड़ी, दो हरी पत्तियाँ। ये बन गया, फूल!', 'Gol gol pankhudi, do hari pattiyan. Ban gaya *Phool!*'],
+      ['two', 'duck', '2', 'Batakh', 'दो! दो की गर्दन कितनी लंबी है ना?', '*Do!* Do ki gardan kitni lambi hai na?', 'चोंच लगाओ, पंख बनाओ। क्वैक क्वैक! बत्तख!', 'Chonch lagao, pankh banao. Quack quack! *Batakh!*'],
+      ['three', 'butterfly', '3', 'Titli', 'तीन! अरे, ये तो आधे पंख जैसा है।', '*Teen!* Arre, ye to aadhe pankh jaisa hai.', 'दूसरी तरफ़ भी पंख बनाओ। उड़ चली, तितली!', 'Doosri taraf bhi pankh banao. Udd chali *Titli!*'],
+      ['four', 'boat', '4', 'Naav', 'चार! इसमें छुपा है एक तिकोन।', '*Chaar!* Isme chhupa hai ek tikon.', 'नीचे नाव, नीचे पानी। छप छप छप! चली हमारी नाव!', 'Neeche naav, neeche paani. Chhap chhap! Chali hamari *Naav!*'],
+      ['five', 'boy', '5', 'Topi wala dost', 'पाँच! इसका पेट गोल मटोल है।', '*Paanch!* Iska pet gol matol hai.', 'आँखें, मुस्कान, और नीली टोपी। ये है टोपी वाला दोस्त!', 'Aankhen, muskaan, aur neeli topi. Ye hai *Topi* *wala* *dost!*'],
+    ].flatMap(([d, pic, n, name, s1, c1, s2, c2]) => [
+      { clear: true, say: s1, cap: c1, els: [{ t: 'sketch', n: d, id: d, z: 5, y: 720, s: 800, dur: 1.5, penColor: R, idle: false }] },
+      { say: s2, cap: c2, gap: 0.5, els: [{ t: 'sketch', n: pic, id: pic, y: 720, s: 800, dur: 4.2, idle: false }, { t: 'text', v: name, y: 1165, size: 105, at: 4, color: '#06d6a0' }], act: [{ id: pic, do: 'pulse', at: 4.3, k: 0.1, sfx: 'ding' }] },
+    ]),
+    { clear: true, say: 'वाह! पाँच नंबर, पाँच ड्रॉइंग! तुम्हें कौन सी सबसे अच्छी लगी?', cap: 'Waah! 5 number, 5 *drawing!* Tumhe kaun si sabse achhi lagi?', mood: 'wow', confetti: true, sfx: 'tada',
+      els: [['flower', 250, 520], ['duck', 540, 520], ['butterfly', 830, 520], ['boat', 390, 890], ['boy', 700, 890]].flatMap(([n, x, y], i) => [n, ['one', 'two', 'three', 'four', 'five'][i]].map((k) => ({ t: 'sketch', n: k, x, y, s: 330, anim: 'pop', idle: false, at: i * 0.35 }))) },
+    { say: 'अगली बार, छह से दस! टाटा!', cap: 'Agli baar, *6 se 10!* Tata!', mood: 'wow', gap: 1 },
+  ],
+};

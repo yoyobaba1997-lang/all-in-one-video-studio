@@ -6,3 +6,6 @@ repos/
 skills_hub/
 registry.json
 .DS_Store
+node_modules/
+kids/.cache/
+outputs/kids/
