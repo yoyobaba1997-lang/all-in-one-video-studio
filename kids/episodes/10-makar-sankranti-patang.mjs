@@ -1,7 +1,7 @@
 const O = (x, y, r, ry = r) => `M${x - r} ${y}a${r} ${ry} 0 1 0 ${2 * r} 0a${r} ${ry} 0 1 0 ${-2 * r} 0Z`;
 export default {
   title: 'Meri Patang!', bpm: 116,
-  youtubeTitle: 'Makar Sankranti Special | Patang Drawing for Kids | Til Gud Ladoo | Kite Song #shorts',
+  youtubeTitle: 'Makar Sankranti Special | Patang Drawing for Kids | Til Gud Ladoo #shorts',
   theme: { frame: '#ff9f1c', accent: '#d90429' },
   sketches: {
     ...Object.fromEntries(['#ef233c', '#ffd60a', '#1e90ff', '#2dc653'].map((f, i) => ['k' + i, [{ d: 'M300 40L480 230L300 440L120 230Z', fill: f, w: 14 }, { d: 'M300 40L300 440M120 230C200 150 400 150 480 230', w: 11 }, { d: 'M300 440C350 480 250 520 300 580', w: 12, c: f }]])),

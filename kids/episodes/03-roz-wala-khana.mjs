@@ -15,7 +15,7 @@ const list = [
 ];
 export default {
   title: 'Roz Khayen ya Kabhi Kabhi?', bpm: 116,
-  youtubeTitle: 'Healthy Food Song for Kids | Roz khayen ya kabhi kabhi? | Haan ji haan, Na ji na! #shorts',
+  youtubeTitle: 'Healthy Food for Kids | Roz khayen ya kabhi kabhi? | Haan ji haan, Na ji na! #shorts',
   theme: { frame: '#90be6d', accent: '#f94144' },
   beats: [
     { say: 'गुड़ गुड़ गुड़! किसके पेट में चूहे कूद रहे हैं?', cap: 'Gud gud gud! Kiske *pet* mein chuhe kood rahe hain?', mood: 'wow', els: [{ t: 'icon', n: 'fork-and-knife-with-plate', y: 720, s: 600 }] },

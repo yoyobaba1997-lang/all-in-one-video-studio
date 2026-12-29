@@ -6,7 +6,7 @@ const pair = (i, s, c) => ({ say: s, cap: c, gap: 0.3, els: [b(i, 0.1), b(i + 1,
 const UP = [0.02, 0.65, 1.39, 2.12, 2.92, 3.73, 4.3, 5.04, 5.76, 6.37], DOWN = [0.02, 1.71, 3.15, 4.75, 6.45, 7.88, 9.53, 11.08, 12.56, 14.01], SECOND = [1.48, 1.58, 1.66, 1.69, 1.46];
 export default {
   title: 'Bandar ke 10 Kele', bpm: 112,
-  youtubeTitle: 'Bandar ke 10 Kele | Ginti 1 se 10 | Counting Song for Kids in Hindi #shorts',
+  youtubeTitle: 'Bandar ke 10 Kele | Ginti 1 se 10 | Counting for Kids in Hindi #shorts',
   theme: { frame: '#f9c74f', accent: '#f3722c' },
   beats: [
     { say: 'एक था बंदर, नाम था चीकू। चीकू को लगी थी, ज़ोर की भूख!', cap: 'Ek tha bandar, naam tha *Cheeku.* Cheeku ko lagi thi zor ki *bhookh!*', els: [{ t: 'icon', n: 'monkey', id: 'm', x: 400, y: 560, s: 460, dur: 2.4 }] },
