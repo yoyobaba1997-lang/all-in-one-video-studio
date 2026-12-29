@@ -174,7 +174,7 @@ function drawItem(c, it, t) {
     outlined(c, String(it.v), 0, 0, sz, it.color || theme.accent, it.font);
   } else if (it.t === 'shape') { // rounded card / circle / line behind things
     c.lineJoin = c.lineCap = 'round'; c.beginPath();
-    if (it.kind === 'circle') c.arc(0, 0, it.r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * p);
+    if (it.kind === 'circle') c.arc(0, 0, it.r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 1.999 * p);
     else if (it.kind === 'line') { c.moveTo(-it.w2 / 2, 0); c.lineTo(-it.w2 / 2 + it.w2 * p, 0); }
     else c.roundRect((-it.bw / 2) * ease(p), (-it.bh / 2) * ease(p), it.bw * ease(p), it.bh * ease(p), 40);
     if (it.fill) { c.fillStyle = it.fill; c.fill(); } c.strokeStyle = it.color || INK; c.lineWidth = it.lw || 7; c.stroke();

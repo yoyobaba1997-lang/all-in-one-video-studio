@@ -52,6 +52,30 @@ Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaa
 | 11 Jan | 17:00 | 25 Sardi mein kya pehnen | ban gaya |
 | 12 Jan | 11:00 | 10 Meri Patang (Makar Sankranti 14 Jan) | ban gaya |
 | 12 Jan | 17:00 | 30 Raat ko soja: chanda mama | ban gaya |
+| 13 Jan | 11:00 | 31 Letter se Drawing: U V W X Y Z | ban gaya |
+| 13 Jan | 17:00 | 35 Do Bakriyan, Ek Pul (kahani) | ban gaya |
+| 14 Jan | 11:00 | 40 Main Kaun sa Phal (paheli) | ban gaya |
+| 14 Jan | 17:00 | 45 Mera Parivaar | ban gaya |
+| 15 Jan | 11:00 | 32 Gol se Drawing | ban gaya |
+| 15 Jan | 17:00 | 36 Chinti aur Tidda (kahani) | ban gaya |
+| 16 Jan | 11:00 | 48 Alag Kaun (quiz) | ban gaya |
+| 16 Jan | 17:00 | 46 Bhookha Dustbin (safai) | ban gaya |
+| 17 Jan | 11:00 | 42 Ulta Pulta (opposites) | ban gaya |
+| 17 Jan | 17:00 | 38 Topiwala aur Bandar (kahani) | ban gaya |
+| 18 Jan | 11:00 | 33 Tikon se Drawing | ban gaya |
+| 18 Jan | 17:00 | 52 Samundar ke Dost | ban gaya |
+| 19 Jan | 11:00 | 43 Hafte ke 7 Din | ban gaya |
+| 19 Jan | 17:00 | 37 Laalchi Kutta (kahani) | ban gaya |
+| 20 Jan | 11:00 | 49 Jaldi Gino, Kitne (ginti quiz) | ban gaya |
+| 20 Jan | 17:00 | 53 Khush, Udaas, Gussa, Dar | ban gaya |
+| 21 Jan | 11:00 | 34 Chaukor se Drawing | ban gaya |
+| 21 Jan | 17:00 | 39 Lomdi aur Angoor (kahani) | ban gaya |
+| 22 Jan | 11:00 | 41 Sabziyon ki Party | ban gaya |
+| 22 Jan | 17:00 | 51 Beej se Ped | ban gaya |
+| 23 Jan | 11:00 | 50 Ye Kiska Bachcha (jaanwar) | ban gaya |
+| 23 Jan | 17:00 | 47 Khilone Samet Lo | ban gaya |
+| 24 Jan | 11:00 | 44 Mausam Aaya | ban gaya |
+| 24 Jan | 17:00 | 54 Rocket se Chaand Par | ban gaya |
 | 25 Jan | 17:00 | 27 Tiranga drawing (Republic Day 26 Jan) | ban gaya |
 | 26 Jan | 11:00 | 28 Mor, Baagh, Kamal: desh ke nishaan | ban gaya |
 
@@ -93,3 +117,27 @@ Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaa
 - 28: Bharat ke Rashtriya Chinh | National Symbols of India for Kids | Mor, Baagh, Kamal #shorts
 - 29: Letter se Drawing Part 4 | P Q R S T | Easy Drawing for Kids #shorts
 - 30: So Ja Chanda Lori | Bedtime for Kids in Hindi | Good Night
+- 31: Letter se Drawing Part 5 | U V W X Y Z | Easy Drawing for Kids #shorts
+- 32: Gol se 5 Drawing! | Circle Drawing Magic | Easy Drawing for Kids in Hindi #shorts
+- 33: Tikon se 5 Drawing! | Triangle Drawing | Samosa, Rocket, Naav | Kids Drawing Hindi #shorts
+- 34: Chaukor se 5 Drawing! | Square Drawing | Robot, TV, School Bag | Kids Drawing Hindi #shorts
+- 35: Do Bakriyan aur Ek Pul | Two Goats Story | Moral Story for Kids in Hindi
+- 36: Chinti aur Tidda ki Kahani | Ant and Grasshopper | Moral Story for Kids in Hindi
+- 37: Laalchi Kutta ki Kahani | The Greedy Dog | Moral Story for Kids in Hindi
+- 38: Topiwala aur Nakalchi Bandar | Cap Seller and Monkeys | Kids Story in Hindi
+- 39: Angoor Khatte Hain! | Lomdi aur Angoor | Fox and Grapes | Kids Story in Hindi
+- 40: Main Kaun sa Phal? | Phalon ki Paheliyan | Fruit Riddles for Kids in Hindi #shorts
+- 41: Sabziyon ki Party! | Vegetables Names for Kids in Hindi | Aaloo Tamatar Gaajar #shorts
+- 42: Ulta Pulta! | Opposites for Kids in Hindi | Bada Chhota, Tez Dheere, Garam Thanda #shorts
+- 43: Hafte ke 7 Din | Days of the Week for Kids in Hindi | Somvaar se Ravivaar #shorts
+- 44: Mausam Aaya! | Garmi, Baarish, Sardi, Basant | Seasons for Kids in Hindi #shorts
+- 45: Mera Parivaar | My Family for Kids in Hindi | Dadi Dada Mummy Papa | Drawing #shorts
+- 46: Bhookha Dustbin! | Kachra Kahan Daalen? | Cleanliness for Kids in Hindi | Swachhta #shorts
+- 47: Khilone Samet Lo! | Clean Up Time for Kids in Hindi | Good Habits | Ginti 1 se 5 #shorts
+- 48: Alag Kaun? | Odd One Out Quiz for Kids in Hindi | Brain Game | Dimaagi Khel #shorts
+- 49: Jaldi Gino, Kitne Hain? | Counting Quiz for Kids in Hindi | Ginti ka Khel #shorts
+- 50: Ye Kiska Bachcha? | Animals and their Babies in Hindi | Pilla, Chooza, Bachhda | Kids Quiz #shorts
+- 51: Beej se Ped Kaise Banta Hai? | Seed to Tree Story for Kids in Hindi | Paudha Lagao #shorts
+- 52: Samundar ke Dost | Sea Animals for Kids in Hindi | Whale, Octopus, Dolphin | Drawing #shorts
+- 53: Khush, Udaas, Gussa, Dar | Feelings for Kids in Hindi | Emotions | Bachchon ki Bhaavnayein #shorts
+- 54: Rocket se Chaand Par! | Space Trip for Kids in Hindi | Ulti Ginti 10 se 1 | Moon, Planets #shorts

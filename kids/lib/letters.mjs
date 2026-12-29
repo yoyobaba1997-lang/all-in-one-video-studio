@@ -85,6 +85,27 @@ const L = {
   T: ['M110 290L490 290M300 290L300 530', 'Table', [
     { d: 'M90 290L510 290L490 330L110 330Z', fill: '#bc6c25', w: 7 }, { d: 'M210 530L390 530', w: 20 }, { d: box(200, 180, 200, 100), fill: '#ffafcc' }, { d: 'M200 215C225 245 245 245 267 215C290 245 312 245 333 215C355 245 380 245 400 215L400 170L200 170Z', fill: '#ffffff' }, { d: box(287, 95, 26, 75), fill: '#4cc9f0' }, { d: 'M300 90C275 70 293 45 300 28C307 45 325 70 300 90Z', fill: '#ff9f1c' }, dot(235, 262, 9, '#ef476f'), dot(300, 262, 9, '#ffd60a'), dot(365, 262, 9, '#06d6a0')],
     'टी! ऊपर छत, नीचे एक टाँग।', '*T!* Upar chhat, neeche ek taang.', 'ये बन गई टेबल! ऊपर रखा केक, और मोमबत्ती। फू!', 'Ye ban gayi *Table!* Upar rakha cake, aur mombatti. Phoo!'],
+  U: ['M190 150L190 380C190 540 410 540 410 380L410 150', 'Pyaala', [
+    { d: 'M405 210C530 190 530 400 405 380', w: 26, c: '#4361ee' }, { d: 'M190 150L190 380C190 540 410 540 410 380L410 150Z', fill: '#4cc9f0', w: 6 }, { d: O(300, 152, 110, 26), fill: '#7f5539' }, { d: 'M245 105C220 80 270 60 245 30M300 100C275 75 325 55 300 20M355 105C330 80 380 60 355 30', c: '#adb5bd', w: 11 },
+    dot(262, 330, 12), dot(338, 330, 12), { d: 'M275 370C288 395 312 395 325 370', w: 9 }, { d: 'M150 540L450 540L420 570L180 570Z', fill: '#f72585' }],
+    'यू! नीचे जाओ, गोल घूमो, ऊपर आओ।', '*U!* Neeche jao, gol ghoomo, upar aao.', 'हैंडल लगाओ, भाप उड़ाओ, चेहरा बनाओ। गरम गरम प्याला!', 'Handle lagao, bhaap udao, chehra banao. Garam garam *Pyaala!*'],
+  V: ['M170 230L300 540L430 230', 'Ice Cream', [
+    { d: 'M170 230L300 540L430 230Z', fill: '#e9a15b', w: 6 }, { d: 'M205 315L365 385M235 385L335 435M395 315L235 385M365 385L265 440', c: '#a0522d', w: 7 }, { d: O(230, 190, 82), fill: '#ff8fab' }, { d: O(370, 190, 82), fill: '#90e0ef' }, { d: O(300, 105, 80), fill: '#fff3b0' }, { d: O(300, 22, 19), fill: '#ef233c', w: 8 }, dot(270, 85, 6, '#ef476f'), dot(325, 105, 6, '#118ab2'), dot(290, 130, 6, '#06d6a0'), dot(210, 185, 6, '#7f5539'), dot(390, 185, 6, '#ef476f')],
+    'वी! नीचे फिसलो, ऊपर चढ़ो!', '*V!* Neeche phislo, upar chadho!', 'ऊपर एक, दो, तीन गोले, और एक चेरी। वाह, आइसक्रीम!', 'Upar ek, do, teen gole, aur ek cherry. Waah, *Ice* *Cream!*'],
+  W: ['M160 110L230 250L300 130L370 250L440 110', 'Phool', [
+    { d: 'M300 400L300 570', c: '#2d6a4f', w: 20 }, { d: 'M300 540C200 540 150 480 140 420C230 420 290 470 300 540Z', fill: '#52b788' }, { d: 'M300 540C400 540 450 480 460 420C370 420 310 470 300 540Z', fill: '#52b788' }, { d: 'M160 110L230 250L300 130L370 250L440 110C480 300 400 410 300 410C200 410 120 300 160 110Z', fill: '#ff4d8d', w: 8 },
+    dot(262, 310, 12), dot(338, 310, 12), { d: 'M275 345C288 368 312 368 325 345', w: 9 }],
+    'डब्ल्यू! नीचे ऊपर, नीचे ऊपर!', '*W!* Neeche upar, neeche upar!', 'पंखुड़ी बनाओ, डंडी बनाओ, दो पत्ते लगाओ। हँसता हुआ फूल!', 'Pankhudi banao, dandi banao, do patte lagao. Hansta hua *Phool!*'],
+  X: ['M160 110L440 490M440 110L160 490', 'Titli', [
+    { d: 'M300 300L160 110C40 90 20 260 110 290C30 330 60 500 160 490Z', fill: '#c77dff' }, { d: 'M300 300L440 110C560 90 580 260 490 290C570 330 540 500 440 490Z', fill: '#c77dff' }, { d: O(140, 200, 30), fill: '#ffd60a', w: 7 }, { d: O(460, 200, 30), fill: '#ffd60a', w: 7 }, { d: O(145, 400, 24), fill: '#4cc9f0', w: 7 }, { d: O(455, 400, 24), fill: '#4cc9f0', w: 7 },
+    { d: O(300, 320, 30, 125), fill: '#7f5539' }, { d: O(300, 175, 44), fill: '#ffd6a5' }, dot(285, 172, 7), dot(315, 172, 7), { d: 'M285 190C293 202 307 202 315 190', w: 7 }, { d: 'M280 135C265 90 240 75 215 80M320 135C335 90 360 75 385 80', w: 9 }],
+    'एक्स! एक तिरछी, दूसरी तिरछी, कट!', '*X!* Ek tirchhi, doosri tirchhi, cut!', 'दो पंख इधर, दो पंख उधर। फुर्र फुर्र, तितली!', 'Do pankh idhar, do pankh udhar. Furr furr *Titli!*'],
+  Y: ['M170 180L300 330L430 180M300 330L300 540', 'Ped', [
+    { d: 'M300 30C380 20 420 70 420 95C500 90 530 160 490 205C520 270 440 310 395 280C360 320 240 320 205 280C160 310 80 270 110 205C70 160 100 90 180 95C180 70 220 20 300 30Z', fill: '#52b788' }, { d: 'M285 330L315 330L330 545L270 545Z', fill: '#9c6644', w: 6 }, dot(200, 150, 20, '#ef233c'), dot(300, 90, 20, '#ef233c'), dot(400, 150, 20, '#ef233c'), dot(300, 215, 20, '#ef233c'), { d: 'M90 550C160 525 230 555 300 545C380 535 450 560 520 545', c: '#2d6a4f', w: 14 }],
+    'वाय! दो हाथ ऊपर, जैसे हुर्रे!', '*Y!* Do haath upar, jaise hurray!', 'हरे हरे पत्ते, लाल लाल सेब। ठंडी छाँव वाला पेड़!', 'Hare hare patte, laal laal seb. Thandi chhaanv wala *Ped!*'],
+  Z: ['M210 260L390 260L230 520L410 520', 'Bijli', [
+    { d: 'M150 230C60 230 60 120 150 120C160 40 290 20 330 85C390 40 480 80 465 145C550 150 545 235 460 235Z', fill: '#adb5bd' }, { d: 'M210 260L390 260L230 520L410 520', w: 84 }, { d: 'M210 260L390 260L230 520L410 520', c: '#ffd60a', w: 64 }, dot(235, 140, 13), dot(345, 140, 13), { d: 'M262 185C280 165 305 165 322 185', w: 9 }, { d: 'M110 290L90 340M130 380L110 430M490 290L470 340M510 380L490 430', c: '#4cc9f0', w: 14 }],
+    'ज़ेड! सीधा, तिरछा, फिर सीधा!', '*Z!* Seedha, tirchha, phir seedha!', 'ऊपर काला बादल, नीचे टप टप बूँदें। कड़ कड़ कड़, बिजली!', 'Upar kaala baadal, neeche tap tap boonden. Kad kad kad *Bijli!*'],
 };
 
 export function lettersEpisode(chars, part, theme) {
@@ -94,13 +115,13 @@ export function lettersEpisode(chars, part, theme) {
     youtubeTitle: `Letter se Drawing Part ${part} | ${list.join(' ')} | Easy Drawing for Kids #shorts`,
     sketches: Object.fromEntries(list.flatMap((c) => [['L' + c, [{ d: L[c][0], c: R, w: 22 }]], ['P' + c, L[c][2]]])),
     beats: [
-      { say: ['पिंकू पेंसिल का जादू देखोगे? लेटर बनेगा ड्रॉइंग!', 'अरे वाह! फिर से जादू का टाइम! लेटर बनेगा ड्रॉइंग!', 'तैयार हो छोटे कलाकार? आज फिर लेटर बनेगा ड्रॉइंग!', 'जल्दी आओ, जल्दी आओ! लेटर बनेगा ड्रॉइंग!'][part - 1], cap: ['Pinku Pencil ka *jaadu* dekhoge? *Letter* banega *drawing!*', 'Arre waah! Phir se *jaadu* ka time! *Letter* banega *drawing!*', 'Taiyaar ho chhote *kalakar?* Letter banega *drawing!*', 'Jaldi aao, jaldi aao! *Letter* banega *drawing!*'][part - 1], mood: 'wow', els: [{ t: 'text', v: list.join(' '), y: 700, size: 190, color: '#118ab2' }] },
+      { say: ['पिंकू पेंसिल का जादू देखोगे? लेटर बनेगा ड्रॉइंग!', 'अरे वाह! फिर से जादू का टाइम! लेटर बनेगा ड्रॉइंग!', 'तैयार हो छोटे कलाकार? आज फिर लेटर बनेगा ड्रॉइंग!', 'जल्दी आओ, जल्दी आओ! लेटर बनेगा ड्रॉइंग!', 'आज एबीसीडी के आखिरी छह लेटर! सब बनेंगे ड्रॉइंग!'][part - 1], cap: ['Pinku Pencil ka *jaadu* dekhoge? *Letter* banega *drawing!*', 'Arre waah! Phir se *jaadu* ka time! *Letter* banega *drawing!*', 'Taiyaar ho chhote *kalakar?* Letter banega *drawing!*', 'Jaldi aao, jaldi aao! *Letter* banega *drawing!*', 'Aaj ABCD ke aakhri *6 letter!* Sab banenge *drawing!*'][part - 1], mood: 'wow', els: [{ t: 'text', v: list.join(' '), y: 700, size: list.length > 5 ? 165 : 190, color: '#118ab2' }] },
       ...list.flatMap((c) => [
         { clear: true, say: L[c][3], cap: L[c][4], els: [{ t: 'sketch', n: 'L' + c, z: 5, y: 720, s: 800, dur: 1.6, penColor: R, idle: false }] },
         { say: L[c][5], cap: L[c][6], gap: 0.5, els: [{ t: 'sketch', n: 'P' + c, id: 'p', y: 720, s: 800, dur: 4.6, idle: false }, { t: 'text', v: L[c][1], y: 1165, size: 105, at: 4.4, color: '#06d6a0' }], act: [{ id: 'p', do: 'pulse', at: 4.7, k: 0.06, sfx: 'ding' }] },
       ]),
-      { clear: true, say: 'पाँच लेटर, पाँच ड्रॉइंग! तुमने कौन सी बनाई?', cap: '5 letter, 5 *drawing!* Tumne kaun si banayi?', mood: 'wow', confetti: true, sfx: 'tada', els: list.flatMap((c, i) => ['P' + c, 'L' + c].map((n) => ({ t: 'sketch', n, x: [230, 540, 850, 380, 700][i], y: i < 3 ? 540 : 920, s: 320, anim: 'pop', idle: false, at: i * 0.35 }))) },
-      { say: part < 4 ? 'अगली बार, और लेटर, और जादू! टाटा!' : 'अपने नाम का पहला लेटर बनाओ, और उससे ड्रॉइंग! टाटा!', cap: part < 4 ? 'Agli baar, aur letter, aur *jaadu!* Tata!' : 'Apne *naam* ka pehla letter banao, aur usse *drawing!* Tata!', mood: 'wow', gap: 1 },
+      { clear: true, say: `${list.length > 5 ? 'छह लेटर, छह' : 'पाँच लेटर, पाँच'} ड्रॉइंग! तुमने कौन सी बनाई?`, cap: `${list.length} letter, ${list.length} *drawing!* Tumne kaun si banayi?`, mood: 'wow', confetti: true, sfx: 'tada', els: list.flatMap((c, i) => ['P' + c, 'L' + c].map((n) => ({ t: 'sketch', n, x: (list.length > 5 ? [230, 540, 850, 230, 540, 850] : [230, 540, 850, 380, 700])[i], y: i < 3 ? 540 : 920, s: 320, anim: 'pop', idle: false, at: i * 0.35 }))) },
+      { say: part === 5 ? 'हुर्रे! ए से ज़ेड तक पूरे हो गए! टाटा!' : part < 4 ? 'अगली बार, और लेटर, और जादू! टाटा!' : 'अपने नाम का पहला लेटर बनाओ, और उससे ड्रॉइंग! टाटा!', cap: part === 5 ? 'Hurray! *A se Z* tak poore ho gaye! Tata!' : part < 4 ? 'Agli baar, aur letter, aur *jaadu!* Tata!' : 'Apne *naam* ka pehla letter banao, aur usse *drawing!* Tata!', mood: 'wow', gap: 1 },
     ],
   };
 }
