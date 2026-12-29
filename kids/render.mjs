@@ -1,5 +1,5 @@
 // node render.mjs <episode.mjs> <voices.json> <out.mp4> <events.json> [--still t1,t2,...]
-import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
+import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
 import { spawn } from 'child_process';
 import { writeFileSync, readFileSync } from 'fs';
 import { once } from 'events';
@@ -10,6 +10,8 @@ import { iconSprite, sketchSprite, rng, INK, PAD } from './art.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 GlobalFonts.registerFromPath(path.join(HERE, 'assets/Baloo2.ttf'), 'Baloo');
 GlobalFonts.registerFromPath(path.join(HERE, 'assets/GochiHand-Regular.ttf'), 'Gochi');
+const brand = JSON.parse(readFileSync(path.join(HERE, 'brand.json'), 'utf8'));
+const logo = await loadImage(path.join(HERE, brand.logo)); // a missing logo must stop the render
 const W = 1080, H = 1920, FPS = 30;
 const [, , epFile, voiceFile, outFile, eventsFile, flag, stills] = process.argv;
 const ep = (await import(pathToFileURL(path.resolve(epFile)))).default;
@@ -180,6 +182,16 @@ function drawItem(c, it, t) {
   c.restore();
   return tip && it.pen !== false ? { tip, color: it.penColor || (it.sp && p < 0.68 ? INK : it.color || theme.accent) } : null;
 }
+function badge(c, x, y, r) { // round channel logo
+  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); c.drawImage(logo, x - r, y - r, r * 2, r * 2); c.restore();
+  c.strokeStyle = theme.frame; c.lineWidth = Math.max(5, r * 0.09); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
+}
+function branding(c, t) {
+  const r = 45, sz = 46, y = 104; c.font = font(sz); const w = c.measureText(brand.name).width, x = W / 2 - (r * 2 + 16 + w) / 2;
+  badge(c, x + r, y, r); c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillStyle = INK; c.fillText(brand.name, x + r * 2 + 16, y + 4);
+  const a = t - beats.at(-1).start; // big logo beside Pinku on the goodbye line
+  if (a > 0) { const k = back(a / 0.5); c.save(); c.translate(690, 1580); c.scale(k, k); badge(c, 0, 0, 118); outlined(c, brand.name, 0, 172, 66, theme.accent); c.restore(); }
+}
 function confetti(c, t0, t) {
   const r = rng(77), a = t - t0; if (a < 0 || a > 2.6) return;
   for (let i = 0; i < 70; i++) {
@@ -193,9 +205,9 @@ function frame(t) {
   const b = [...beats].reverse().find((q) => t >= q.start) || beats[0];
   // title strip
   const ts = 78; c.font = font(ts); const tw = c.measureText(ep.title).width, k = Math.min(1, 880 / tw), pop = back(clamp(t / 0.5));
-  c.save(); c.translate(W / 2, 190); c.scale(k * pop, k * pop); outlined(c, ep.title, 0, 0, ts, theme.accent); c.restore();
+  c.save(); c.translate(W / 2, 212); c.scale(k * pop, k * pop); outlined(c, ep.title, 0, 0, ts, theme.accent); c.restore();
   c.strokeStyle = theme.frame; c.lineWidth = 10; c.lineCap = 'round'; c.beginPath();
-  const half = (Math.min(880, tw) / 2) * clamp(t / 0.8); for (let i = -20; i <= 20; i++) { const x = W / 2 + (half * i) / 20, y = 250 + Math.sin(i * 1.1) * 4; i === -20 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke();
+  const half = (Math.min(880, tw) / 2) * clamp(t / 0.8); for (let i = -20; i <= 20; i++) { const x = W / 2 + (half * i) / 20, y = 270 + Math.sin(i * 1.1) * 4; i === -20 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke();
   let pen = null; for (const it of drawOrder) pen = drawItem(c, it, t) || pen;
   if (b.clear && t - b.start < 0.45) { // duster sweeps the board
     const q = (t - b.start) / 0.45, x = -150 + q * (W + 300); c.fillStyle = theme.bg; c.fillRect(58, 285, Math.max(0, Math.min(x, W - 58) - 58), 985);
@@ -209,6 +221,7 @@ function frame(t) {
     c.strokeStyle = theme.accent; c.lineCap = 'round'; c.beginPath(); c.arc(0, 0, 92, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * left) / tot); c.stroke(); outlined(c, String(Math.ceil(left)), 0, 8, 110, theme.accent); c.restore();
   }
   caption(c, b, t);
+  branding(c, t);
   for (const q of beats) if (q.confetti) confetti(c, q.vs, t);
 }
 
