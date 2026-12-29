@@ -8,7 +8,7 @@ const S = [
 const K = [['अरे! मुझे गुदगुदी हो रही है!', 'Keetu: Arre! Mujhe *gudgudi* ho rahi hai!'], ['नहीं नहीं! साबुन नहीं!', 'Keetu: Nahi nahi! *Sabun* nahi!'], ['मैं फिसल रहा हूँ!', 'Keetu: Main *phisal* raha hoon!'], ['मैं छोटा होता जा रहा हूँ!', 'Keetu: Main *chhota* hota ja raha hoon!']];
 export default {
   title: 'Haath Dho Lo!', bpm: 118,
-  youtubeTitle: 'Haath Dho Lo Song | 5 Steps Hand Wash for Kids | Good Habits in Hindi #shorts',
+  youtubeTitle: 'Haath Dho Lo! | 5 Steps Hand Wash for Kids | Good Habits in Hindi #shorts',
   theme: { frame: '#00b4d8', accent: '#0077b6' },
   sketches: { face: [{ d: 'M190 250a38 45 0 1 0 76 0a38 45 0 1 0 -76 0ZM290 250a38 45 0 1 0 76 0a38 45 0 1 0 -76 0Z', fill: '#ffffff' }, { d: 'M218 258a17 17 0 1 0 34 0a17 17 0 1 0 -34 0ZM306 258a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z', fill: '#2b2d42', line: false }, { d: 'M215 330C245 390 320 390 345 330Z', fill: '#d90429' }] },
   beats: [

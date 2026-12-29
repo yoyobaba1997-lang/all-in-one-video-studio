@@ -1,0 +1,20 @@
+export default {
+  title: 'Kachhua aur Khargosh', bpm: 96,
+  youtubeTitle: 'Kachhua aur Khargosh ki Kahani | Rabbit and Tortoise | Moral Story for Kids in Hindi',
+  theme: { frame: '#80b918', accent: '#386641' },
+  sketches: { road: [{ d: 'M20 300L580 300', c: '#bc8a5f', w: 16 }, { d: 'M40 330L90 330M150 330L210 330M280 330L340 330M410 330L470 330M520 330L570 330', c: '#ddb892', w: 9 }] },
+  beats: [
+    { say: 'एक था खरगोश, बहुत तेज़! और एक था कछुआ, बहुत धीरे!', cap: 'Ek tha *khargosh,* bahut *tez!* Aur ek tha *kachhua,* bahut *dheere!*', els: [{ t: 'icon', n: 'rabbit', id: 'K', x: 290, y: 700, s: 420, dur: 2, flip: true }, { t: 'icon', n: 'turtle', id: 'T', x: 790, y: 740, s: 400, w: 0.5, dur: 2 }] },
+    { say: 'हा हा! कछुए, तू तो कितना धीरे चलता है! रेस लगाएगा?', cap: 'Khargosh: Ha ha! Tu to kitna *dheere* chalta hai! *Race* lagayega?', voice: 'kid', act: [{ id: 'K', do: 'jump', dur: 1.8, n: 4, h: 60 }] },
+    { say: 'हाँ हाँ, क्यों नहीं! चलो रेस लगाते हैं।', cap: 'Kachhua: Haan haan, *kyon* nahi! Chalo race lagate hain.', voice: 'bhaiya', act: [{ id: 'T', do: 'shake', dur: 0.8 }] },
+    { clear: true, say: 'तैयार! एक, दो, तीन, और भागो!', cap: 'Taiyaar! *Ek, do, teen,* aur *bhaago!*', mood: 'wow', gap: 0.3, els: [{ t: 'sketch', n: 'road', x: 540, y: 640, s: 960, dur: 0.8, idle: false, z: -1 }, { t: 'sketch', n: 'road', x: 540, y: 1100, s: 960, at: 0.4, dur: 0.8, idle: false, z: -1 }, { t: 'icon', n: 'chequered-flag', x: 930, y: 850, s: 220, at: 0.8, dur: 0.9 }, { t: 'icon', n: 'rabbit', id: 'K', x: 170, y: 530, s: 240, flip: true, anim: 'pop', at: 0.2 }, { t: 'icon', n: 'turtle', id: 'T', x: 170, y: 1010, s: 220, flip: true, anim: 'pop', at: 0.4 }] },
+    { say: 'खरगोश भागा, सर्र्र! कछुआ चला, टुक टुक टुक!', cap: 'Khargosh bhaaga, *sarrr!* Kachhua chala, *tuk tuk tuk!*', act: [{ id: 'K', do: 'move', x: 640, at: 0.6, dur: 0.7, sfx: 'wipe' }, { id: 'T', do: 'move', x: 290, w: 0.5, dur: 2 }] },
+    { say: 'अरे, कछुआ तो बहुत पीछे है! मैं थोड़ा सो लेता हूँ। खर्र खर्र!', cap: 'Khargosh: Kachhua to bahut *peechhe* hai! Main thoda *so* leta hoon. Kharrr!', voice: 'kid', gap: 0.6, els: [{ t: 'text', v: 'Zzz', id: 'z', x: 860, y: 430, size: 120, color: '#118ab2', w: 0.7 }] },
+    { say: 'पर कछुआ रुका नहीं। टुक टुक, चलता रहा, चलता रहा!', cap: 'Par kachhua *ruka nahi.* Tuk tuk, *chalta* raha, chalta raha!', act: [{ id: 'T', do: 'move', x: 680, dur: 4.2 }] },
+    { say: 'खरगोश की नींद खुली! अरे बाप रे! कछुआ कहाँ गया?', cap: 'Khargosh ki neend khuli! Arre baap re! Kachhua *kahan* gaya?', mood: 'wow', act: [{ id: 'z', do: 'hide', w: 0.2 }, { id: 'K', do: 'shake', w: 0.3, dur: 1, sfx: 'boing' }, { id: 'T', do: 'move', x: 900, w: 0.4, dur: 2 }, { id: 'K', do: 'move', x: 760, w: 0.75, dur: 0.8 }] },
+    { clear: true, say: 'कछुआ जीत गया! हुर्रे!', cap: '*Kachhua* jeet gaya! Hurray!', confetti: true, sfx: 'tada', mood: 'wow', gap: 0.8, els: [{ t: 'icon', n: 'turtle', id: 'W', x: 540, y: 860, s: 480, anim: 'pop' }, { t: 'icon', n: 'trophy', id: 'W', x: 540, y: 480, s: 280, anim: 'pop', at: 0.4 }], act: [{ id: 'W', do: 'jump', at: 0.8, dur: 1.6, n: 3, h: 50 }] },
+    { say: 'बच्चों, कछुआ क्यों जीता?', cap: 'Bachchon, kachhua *kyon* jeeta?', think: 2, mood: 'think', gap: 0.1 },
+    { say: 'क्योंकि वो रुका नहीं! धीरे धीरे, पर लगातार। यही है जीत का राज़!', cap: 'Kyonki wo *ruka nahi!* Dheere dheere, par *lagataar.* Yahi hai jeet ka raaz!', sfx: 'ding' },
+    { say: 'तुम भी कोशिश करते रहना! टाटा!', cap: 'Tum bhi *koshish* karte rehna! Tata!', gap: 1, mood: 'wow' },
+  ],
+};

@@ -1,0 +1,20 @@
+export default {
+  title: 'Do Dost, Ek Seb', bpm: 100,
+  youtubeTitle: 'Do Dost, Ek Seb | Sharing is Caring Kahani | Moral Story for Kids in Hindi',
+  theme: { frame: '#f28482', accent: '#c1121f' },
+  sketches: { half1: [{ d: 'M290 120C180 60 70 160 90 310C110 460 210 530 290 490Z', fill: '#ef233c' }, { d: 'M290 150C210 120 125 200 135 310C145 430 220 480 290 460Z', fill: '#fff3b0' }, { d: 'M245 290C230 310 235 335 250 345C262 330 260 305 245 290Z', fill: '#6f4518' }],
+    half2: [{ d: 'M310 120C420 60 530 160 510 310C490 460 390 530 310 490Z', fill: '#ef233c' }, { d: 'M310 150C390 120 475 200 465 310C455 430 380 480 310 460Z', fill: '#fff3b0' }, { d: 'M355 290C340 310 345 335 360 345C372 330 370 305 355 290Z', fill: '#6f4518' }] },
+  beats: [
+    { say: 'ये है मिनी खरगोश, और ये है चिंटू गिलहरी। दोनों पक्के दोस्त!', cap: 'Ye hai *Mini* khargosh, aur ye hai *Chintu* gilahri. Dono pakke *dost!*', els: [{ t: 'icon', n: 'rabbit', id: 'M', x: 270, y: 900, s: 380, dur: 2, flip: true }, { t: 'icon', n: 'chipmunk', id: 'C', x: 810, y: 900, s: 380, at: 2.4, dur: 2 }] },
+    { say: 'एक दिन दोनों को मिला, एक लाल लाल सेब!', cap: 'Ek din dono ko mila, ek laal laal *seb!*', mood: 'wow', els: [{ t: 'icon', n: 'red-apple', id: 'A', x: 540, y: 500, s: 270, at: 1.6, dur: 1.6 }] },
+    { say: 'ये मेरा है! मैंने पहले देखा!', cap: 'Mini: Ye *mera* hai! Maine pehle dekha!', voice: 'kid', act: [{ id: 'M', do: 'jump', dur: 1.3, h: 60 }, { id: 'A', do: 'move', x: 340, y: 560, at: 0.6, dur: 0.4 }] },
+    { say: 'नहीं! ये मेरा है! मुझे भूख लगी है!', cap: 'Chintu: Nahi! Ye *mera* hai! Mujhe bhookh lagi hai!', voice: 'kid', act: [{ id: 'C', do: 'jump', dur: 1.3, h: 60 }, { id: 'A', do: 'move', x: 740, y: 560, at: 0.6, dur: 0.4 }] },
+    { say: 'इधर खींचा, उधर खींचा! और धम्म! सेब लुढ़क गया!', cap: 'Idhar kheencha, udhar kheencha! Aur *dhamm!* Seb ludhak gaya!', mood: 'wow', gap: 0.6, act: [{ id: 'A', do: 'move', x: 340, y: 560, at: 0.2, dur: 0.5 }, { id: 'A', do: 'move', x: 740, y: 560, at: 1.1, dur: 0.5 }, { id: 'A', do: 'move', x: 540, y: 1050, w: 0.55, dur: 0.6, sfx: 'boing' }, { id: 'A', do: 'spin', w: 0.55, dur: 0.6 }] },
+    { say: 'दोनों उदास हो गए। अब बताओ बच्चों, क्या करना चाहिए?', cap: 'Dono *udaas* ho gaye. Ab batao bachchon, *kya* karna chahiye?', think: 3, mood: 'think', gap: 0.1 },
+    { say: 'मिनी बोली, आधा तुम खाओ, आधा मैं खाऊँ!', cap: 'Mini boli, *aadha* tum khao, *aadha* main khaun!', sfx: 'ding', act: [{ id: 'A', do: 'hide', w: 0.4 }, { id: 'M', do: 'jump', dur: 1.2, h: 40 }], els: [{ t: 'sketch', n: 'half1', id: 'h1', x: 520, y: 560, s: 400, w: 0.45, anim: 'pop', idle: false }, { t: 'sketch', n: 'half2', id: 'h2', x: 560, y: 560, s: 400, w: 0.45, anim: 'pop', idle: false }] },
+    { say: 'ये लो! एक तुम्हारा, एक मेरा। कुरुम कुरुम कुरुम!', cap: 'Ye lo! Ek tumhara, ek mera. *Kurum kurum kurum!*', mood: 'wow', gap: 0.6, act: [{ id: 'h1', do: 'move', x: 330, y: 540, dur: 0.8 }, { id: 'h2', do: 'move', x: 760, y: 540, dur: 0.8 }, { id: 'M', do: 'jump', w: 0.55, dur: 1.4, n: 4, h: 30 }, { id: 'C', do: 'jump', w: 0.55, dur: 1.4, n: 4, h: 30 }] },
+    { say: 'थैंक यू मिनी! बाँट के खाने में, ज़्यादा मज़ा आता है!', cap: 'Chintu: Thank you Mini! *Baant* ke khane mein zyada *mazaa* aata hai!', voice: 'kid', els: [{ t: 'icon', n: 'heart-suit', x: 540, y: 830, s: 190, anim: 'pop', w: 0.5 }] },
+    { say: 'तो याद रखना! मिल बाँट के खाओ, दोस्ती बढ़ाओ!', cap: 'To yaad rakhna! *Mil baant* ke khao, *dosti* badhao!', confetti: true, sfx: 'tada', mood: 'wow', act: [{ id: '*', do: 'jump', at: 0.5, dur: 1.4, h: 40 }] },
+    { say: 'आज तुम अपने दोस्त के साथ क्या बाँटोगे? टाटा!', cap: 'Aaj tum apne dost ke saath kya *baantoge?* Tata!', gap: 1 },
+  ],
+};

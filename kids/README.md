@@ -10,6 +10,7 @@ cd kids && npm install && cd ..
 ```
 
 - `episodes/NN-name.mjs`: one file per video. Each beat has `say` (Devanagari, for the voice), `cap` (Roman caption, `*word*` = highlight), `els` (things to draw) and `act` (jump, shake, move, reveal, hide).
+- `lib/letters.mjs`: the 20 letter drawings (A to T) shared by the four "Letter se Drawing" episodes.
 - `brand.json`: channel name and logo, stamped on every frame and shown large at the end. Rendering fails if the logo is missing.
 - `render.mjs`, `art.mjs`: timeline, drawing and mascot. `voice.py`: edge-tts voices, plus music and effects synthesised in code.
 - Artwork: Fluent Emoji (MIT, Microsoft) and original sketches. Fonts: Baloo 2, Gochi Hand (OFL).
