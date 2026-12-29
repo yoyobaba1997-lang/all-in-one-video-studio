@@ -1,5 +1,5 @@
 """Builds the YouTube details (title, description, tags, date) for every kids Short.
-Usage: python3 kids/upload/details.py > details.json, or details.py NN for one request body   (dates come from PLAN.md, 5 PM IST)"""
+Usage: python3 kids/upload/details.py > details.json, or details.py NN for one request body   (dates and India times come from PLAN.md)"""
 import json, re, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -39,13 +39,13 @@ D = {
 SERIES = "Pinku Pencil Ki Jaadui Pathshala"
 def main():
     plan = (K / "PLAN.md").read_text()
-    dates = {n: d for d, n in re.findall(r"^\| (\d+ \w{3}) \| (\d\d) ", plan, re.M)}
+    dates = {n: (d, t) for d, t, n in re.findall(r"^\| (\d+ \w{3}) \| (\d\d:\d\d) \| (\d\d) ", plan, re.M)}
     out = []
     for ep in sorted((K / "episodes").glob("*.mjs")):
         n = ep.name[:2]; hook, learn, tip, tags = D[n]
         title = subprocess.run(["node", "--input-type=module", "-e", f"console.log((await import({json.dumps(ep.as_uri())})).default.youtubeTitle)"], capture_output=True, text=True, check=True).stdout.strip()
-        day, mon = dates[n].split(); year = 2026 if mon == "Dec" else 2027
-        when = datetime.strptime(f"{day} {mon} {year} 17:00", "%d %b %Y %H:%M").replace(tzinfo=timezone(timedelta(hours=5, minutes=30)))
+        date, clock = dates[n]; day, mon = date.split(); year = 2026 if mon == "Dec" else 2027
+        when = datetime.strptime(f"{day} {mon} {year} {clock}", "%d %b %Y %H:%M").replace(tzinfo=timezone(timedelta(hours=5, minutes=30)))
         words = [t.strip() for t in tags.split(",")]
         hashes = " ".join("#" + re.sub(r"\W", "", t.title()) for t in words[:2])
         desc = (f"{hook}\n\n📚 Bachche kya seekhenge: {learn}\n👶 Kiske liye: Nursery, LKG (Junior KG) aur UKG (Senior KG)\n👨‍👩‍👧 Mummy Papa ke liye tip: {tip}\n\n"
@@ -53,13 +53,13 @@ def main():
                 "Credits: kuch chitra Microsoft Fluent Emoji (MIT License) par aadharit hain.")
         allt = words + ["hindi kids video", "nursery", "lkg", "ukg", "preschool learning", "whiteboard drawing", "pinku pencil"]
         assert len(title) <= 100 and "<" not in desc and len(desc) < 4500 and sum(len(t) + 3 for t in allt) < 480, n
-        out.append({"n": n, "file": ep.stem + ".mp4", "publishAt": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "ist": when.strftime("%d %b %Y"),
+        out.append({"n": n, "file": ep.stem + ".mp4", "publishAt": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "ist": when.strftime("%d %b %Y %H:%M"),
                     "snippet": {"title": title, "description": desc, "tags": allt, "categoryId": "27", "defaultLanguage": "hi", "defaultAudioLanguage": "hi"}})
     if len(sys.argv) > 1:  # details.py NN: the request body for one video
         o = next(x for x in out if x["n"] == sys.argv[1])
         status = {"privacyStatus": "private", "publishAt": o["publishAt"], "selfDeclaredMadeForKids": True, "embeddable": True, "license": "youtube"}
         if datetime.fromisoformat(o["publishAt"].replace("Z", "+00:00")) < datetime.now(timezone.utc) + timedelta(minutes=15):
-            del status["publishAt"]; status["privacyStatus"] = "public"  # slot already passed
+            sys.exit(f"{n}: slot {o['ist']} has passed. Move it to a free slot in PLAN.md first.")
         print(json.dumps({"snippet": o["snippet"], "status": status}, ensure_ascii=False))
     else: json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
 if __name__ == "__main__": main()

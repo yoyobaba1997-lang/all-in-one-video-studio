@@ -1,6 +1,6 @@
-# Pinku Pencil: 30 din ka plan (30 Dec 2026 se 28 Jan 2027)
+# Pinku Pencil: upload plan (30 Dec 2026 se 26 Jan 2027)
 
-Roz 1 video. Age: Nursery, Junior KG, Senior KG. Style: whiteboard sketch. Host: Pinku Pencil.
+Roz 2 video. Age: Nursery, Junior KG, Senior KG. Style: whiteboard sketch. Host: Pinku Pencil.
 
 ## Trend check (YouTube Data API, 29 Dec 2026, videos Nov-Dec 2026 ke)
 
@@ -20,38 +20,40 @@ Ye search ke top results hain, poore YouTube ka average nahi. Instagram ka data 
 
 ## Timeline
 
-| Date | Video | Status |
-|---|---|---|
-| 30 Dec | 01 Number se Drawing (1-5) | batch 1, ban gaya |
-| 31 Dec | 09 Naya Saal, 5 Vaade | batch 1, ban gaya |
-| 1 Jan | 03 Roz Khayen ya Kabhi Kabhi | batch 1, ban gaya |
-| 2 Jan | 02 Number se Drawing (6-10) | batch 1, ban gaya |
-| 3 Jan | 04 Chalo Chidiyaghar | batch 1, ban gaya |
-| 4 Jan | 06 Bandar ke 10 Kele | batch 1, ban gaya |
-| 5 Jan | 08 Ye Kaun sa Rang | batch 1, ban gaya |
-| 6 Jan | 12 Haath Dho Lo | batch 1, ban gaya |
-| 7 Jan | 11 Sher aur Chuha (kahani) | batch 1, ban gaya |
-| 8 Jan | 07 A se Z tak | batch 1, ban gaya |
-| 9 Jan | 05 Parchhai Pehchano | batch 1, ban gaya |
-| 10 Jan | 13 Letter se Drawing: A B C D E | batch 2, ban gaya |
-| 11 Jan | 14 Do dost, ek seb (sharing kahani) | batch 2, ban gaya |
-| 12 Jan | 15 Brush karo, chamak chamak | batch 2, ban gaya |
-| 13 Jan | 10 Meri Patang (Makar Sankranti 14 Jan) | batch 1, ban gaya |
-| 14 Jan | 16 Letter se Drawing: F G H I J | batch 2, ban gaya |
-| 15 Jan | 17 Kachhua aur Khargosh (kahani) | batch 2, ban gaya |
-| 16 Jan | 18 Khet ke jaanwar aur awaaz | batch 2, ban gaya |
-| 17 Jan | 19 Shapes: gol, chaukor, tikon ka ghar | batch 2, ban gaya |
-| 18 Jan | 20 Mera shareer: aankh, naak, kaan | batch 2, ban gaya |
-| 19 Jan | 21 Traffic light: laal, peela, hara | batch 2, ban gaya |
-| 20 Jan | 22 Letter se Drawing: K L M N O | batch 2, ban gaya |
-| 21 Jan | 23 Pyaasa Kauwa (kahani) | batch 2, ban gaya |
-| 22 Jan | 24 Gaadiyan: bus, train, plane ki awaaz | batch 2, ban gaya |
-| 23 Jan | 25 Sardi mein kya pehnen | batch 2, ban gaya |
-| 24 Jan | 26 Jaadui shabd: Please, Sorry, Thank you | batch 2, ban gaya |
-| 25 Jan | 27 Tiranga drawing (Republic Day 26 Jan) | batch 2, ban gaya |
-| 26 Jan | 28 Mor, Baagh, Kamal: desh ke nishaan | batch 2, ban gaya |
-| 27 Jan | 29 Letter se Drawing: P Q R S T | batch 2, ban gaya |
-| 28 Jan | 30 Raat ko soja: chanda mama | batch 2, ban gaya |
+Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaar se pehle, Tiranga aur Desh ke Nishaan 25-26 Jan ko.
+
+| Date | Time | Video | Status |
+|---|---|---|---|
+| 30 Dec | 17:00 | 01 Number se Drawing (1-5) | ban gaya |
+| 30 Dec | 20:00 | 03 Roz Khayen ya Kabhi Kabhi | ban gaya |
+| 31 Dec | 11:00 | 04 Chalo Chidiyaghar | ban gaya |
+| 31 Dec | 17:00 | 09 Naya Saal, 5 Vaade | ban gaya |
+| 1 Jan | 11:00 | 02 Number se Drawing (6-10) | ban gaya |
+| 1 Jan | 17:00 | 06 Bandar ke 10 Kele | ban gaya |
+| 2 Jan | 11:00 | 08 Ye Kaun sa Rang | ban gaya |
+| 2 Jan | 17:00 | 11 Sher aur Chuha (kahani) | ban gaya |
+| 3 Jan | 11:00 | 07 A se Z tak | ban gaya |
+| 3 Jan | 17:00 | 12 Haath Dho Lo | ban gaya |
+| 4 Jan | 11:00 | 13 Letter se Drawing: A B C D E | ban gaya |
+| 4 Jan | 17:00 | 14 Do dost, ek seb (sharing kahani) | ban gaya |
+| 5 Jan | 11:00 | 05 Parchhai Pehchano | ban gaya |
+| 5 Jan | 17:00 | 15 Brush karo, chamak chamak | ban gaya |
+| 6 Jan | 11:00 | 16 Letter se Drawing: F G H I J | ban gaya |
+| 6 Jan | 17:00 | 17 Kachhua aur Khargosh (kahani) | ban gaya |
+| 7 Jan | 11:00 | 18 Khet ke jaanwar aur awaaz | ban gaya |
+| 7 Jan | 17:00 | 19 Shapes: gol, chaukor, tikon ka ghar | ban gaya |
+| 8 Jan | 11:00 | 22 Letter se Drawing: K L M N O | ban gaya |
+| 8 Jan | 17:00 | 23 Pyaasa Kauwa (kahani) | ban gaya |
+| 9 Jan | 11:00 | 20 Mera shareer: aankh, naak, kaan | ban gaya |
+| 9 Jan | 17:00 | 21 Traffic light: laal, peela, hara | ban gaya |
+| 10 Jan | 11:00 | 24 Gaadiyan: bus, train, plane ki awaaz | ban gaya |
+| 10 Jan | 17:00 | 26 Jaadui shabd: Please, Sorry, Thank you | ban gaya |
+| 11 Jan | 11:00 | 29 Letter se Drawing: P Q R S T | ban gaya |
+| 11 Jan | 17:00 | 25 Sardi mein kya pehnen | ban gaya |
+| 12 Jan | 11:00 | 10 Meri Patang (Makar Sankranti 14 Jan) | ban gaya |
+| 12 Jan | 17:00 | 30 Raat ko soja: chanda mama | ban gaya |
+| 25 Jan | 17:00 | 27 Tiranga drawing (Republic Day 26 Jan) | ban gaya |
+| 26 Jan | 11:00 | 28 Mor, Baagh, Kamal: desh ke nishaan | ban gaya |
 
 ## Upload se pehle
 
