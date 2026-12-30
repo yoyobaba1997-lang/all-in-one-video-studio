@@ -24,12 +24,12 @@ Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaa
 
 | Date | Time | Video | Status |
 |---|---|---|---|
-| 30 Dec | 17:00 | 01 Number se Drawing (1-5) | ban gaya |
-| 30 Dec | 20:00 | 03 Roz Khayen ya Kabhi Kabhi | ban gaya |
-| 31 Dec | 11:00 | 04 Chalo Chidiyaghar | ban gaya |
-| 31 Dec | 17:00 | 09 Naya Saal, 5 Vaade | ban gaya |
-| 1 Jan | 11:00 | 02 Number se Drawing (6-10) | ban gaya |
-| 1 Jan | 17:00 | 06 Bandar ke 10 Kele | ban gaya |
+| 30 Dec | 17:00 | 01 Number se Drawing (1-5) | YouTube par: X2jqRxGSveU |
+| 30 Dec | 20:00 | 03 Roz Khayen ya Kabhi Kabhi | YouTube par: MLSD46688U8 |
+| 31 Dec | 11:00 | 04 Chalo Chidiyaghar | YouTube par: vTuhjK7lGP0 |
+| 31 Dec | 17:00 | 09 Naya Saal, 5 Vaade | YouTube par: S1ZhE8TPKrg |
+| 1 Jan | 11:00 | 02 Number se Drawing (6-10) | YouTube par: vSbDYUk6udY |
+| 1 Jan | 17:00 | 06 Bandar ke 10 Kele | YouTube par: hDfLUVOw0TI |
 | 2 Jan | 11:00 | 08 Ye Kaun sa Rang | ban gaya |
 | 2 Jan | 17:00 | 11 Sher aur Chuha (kahani) | ban gaya |
 | 3 Jan | 11:00 | 07 A se Z tak | ban gaya |

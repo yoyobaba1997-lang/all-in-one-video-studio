@@ -15,4 +15,6 @@ Steps for each video, in the order of the PLAN.md table:
 If a slot has passed, move the video to a later free slot in PLAN.md (at most 2 kids videos public on one day). `details.py` refuses past slots.
 
 `uploadLimitExceeded` means the channel's daily limit is used up. Stop and try the next day.
+On 30 Dec 2026 it came after 10 uploads (6 kids, 4 Gita).
 The Gita series uses the same limit, so leave room for its 2 videos a day.
+Put each uploaded id in the Status column of PLAN.md. A `publishAt` that is already past makes the video public at once.
