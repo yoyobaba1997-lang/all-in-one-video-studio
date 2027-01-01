@@ -30,14 +30,14 @@ Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaa
 | 31 Dec | 17:00 | 09 Naya Saal, 5 Vaade | YouTube par: S1ZhE8TPKrg |
 | 1 Jan | 11:00 | 02 Number se Drawing (6-10) | YouTube par: vSbDYUk6udY |
 | 1 Jan | 17:00 | 06 Bandar ke 10 Kele | YouTube par: hDfLUVOw0TI |
-| 2 Jan | 11:00 | 08 Ye Kaun sa Rang | ban gaya |
-| 2 Jan | 17:00 | 11 Sher aur Chuha (kahani) | ban gaya |
-| 3 Jan | 11:00 | 07 A se Z tak | ban gaya |
-| 3 Jan | 17:00 | 12 Haath Dho Lo | ban gaya |
-| 4 Jan | 11:00 | 13 Letter se Drawing: A B C D E | ban gaya |
-| 4 Jan | 17:00 | 14 Do dost, ek seb (sharing kahani) | ban gaya |
-| 5 Jan | 11:00 | 05 Parchhai Pehchano | ban gaya |
-| 5 Jan | 17:00 | 15 Brush karo, chamak chamak | ban gaya |
+| 2 Jan | 11:00 | 08 Ye Kaun sa Rang | YouTube par: CI_J70V2Ix0 |
+| 2 Jan | 17:00 | 11 Sher aur Chuha (kahani) | YouTube par: eK6SF5i5YiA |
+| 3 Jan | 11:00 | 07 A se Z tak | YouTube par: oanmc_W1XOw |
+| 3 Jan | 17:00 | 12 Haath Dho Lo | YouTube par: mr3vKCh9G7M |
+| 4 Jan | 11:00 | 13 Letter se Drawing: A B C D E | YouTube par: Pw4ZUfbBif8 |
+| 4 Jan | 17:00 | 14 Do dost, ek seb (sharing kahani) | YouTube par: Bimw4B0nPW0 |
+| 5 Jan | 11:00 | 05 Parchhai Pehchano | YouTube par: 4b72vVRpBBI |
+| 5 Jan | 17:00 | 15 Brush karo, chamak chamak | YouTube par: trOVhx4QKoA |
 | 6 Jan | 11:00 | 16 Letter se Drawing: F G H I J | ban gaya |
 | 6 Jan | 17:00 | 17 Kachhua aur Khargosh (kahani) | ban gaya |
 | 7 Jan | 11:00 | 18 Khet ke jaanwar aur awaaz | ban gaya |
