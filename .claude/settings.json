@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Zapier__youtube_make_api_get_request",
+      "mcp__Zapier__youtube_make_api_mutating_request"
+    ]
+  }
+}
