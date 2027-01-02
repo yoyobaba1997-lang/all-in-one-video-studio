@@ -38,14 +38,14 @@ Roz 2 video (user ne 30 Dec ko kaha). Time India ka hai. Patang 14 Jan ke tyohaa
 | 4 Jan | 17:00 | 14 Do dost, ek seb (sharing kahani) | YouTube par: Bimw4B0nPW0 |
 | 5 Jan | 11:00 | 05 Parchhai Pehchano | YouTube par: 4b72vVRpBBI |
 | 5 Jan | 17:00 | 15 Brush karo, chamak chamak | YouTube par: trOVhx4QKoA |
-| 6 Jan | 11:00 | 16 Letter se Drawing: F G H I J | ban gaya |
-| 6 Jan | 17:00 | 17 Kachhua aur Khargosh (kahani) | ban gaya |
-| 7 Jan | 11:00 | 18 Khet ke jaanwar aur awaaz | ban gaya |
-| 7 Jan | 17:00 | 19 Shapes: gol, chaukor, tikon ka ghar | ban gaya |
-| 8 Jan | 11:00 | 22 Letter se Drawing: K L M N O | ban gaya |
-| 8 Jan | 17:00 | 23 Pyaasa Kauwa (kahani) | ban gaya |
-| 9 Jan | 11:00 | 20 Mera shareer: aankh, naak, kaan | ban gaya |
-| 9 Jan | 17:00 | 21 Traffic light: laal, peela, hara | ban gaya |
+| 6 Jan | 11:00 | 16 Letter se Drawing: F G H I J | YouTube par: -7r1E9Doe_E |
+| 6 Jan | 17:00 | 17 Kachhua aur Khargosh (kahani) | YouTube par: pGO22Hp5RiE |
+| 7 Jan | 11:00 | 18 Khet ke jaanwar aur awaaz | YouTube par: arruUQF5tiA |
+| 7 Jan | 17:00 | 19 Shapes: gol, chaukor, tikon ka ghar | YouTube par: d1qNsfTBQDw |
+| 8 Jan | 11:00 | 22 Letter se Drawing: K L M N O | YouTube par: VtigT_w5EuY |
+| 8 Jan | 17:00 | 23 Pyaasa Kauwa (kahani) | YouTube par: PT24hz3V65I |
+| 9 Jan | 11:00 | 20 Mera shareer: aankh, naak, kaan | YouTube par: 2DiX2cdf6Gk |
+| 9 Jan | 17:00 | 21 Traffic light: laal, peela, hara | YouTube par: UhGW1014HmI |
 | 10 Jan | 11:00 | 24 Gaadiyan: bus, train, plane ki awaaz | ban gaya |
 | 10 Jan | 17:00 | 26 Jaadui shabd: Please, Sorry, Thank you | ban gaya |
 | 11 Jan | 11:00 | 29 Letter se Drawing: P Q R S T | ban gaya |
